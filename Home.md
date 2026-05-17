@@ -1,26 +1,70 @@
-##  Главная страница Wiki
+# Telegram Recommendation & Banking System Wiki
 
-```md
-# Recommendation System Wiki
+##  Описание проекта
 
-##  Проект
-Telegram Recommendation Bot — система динамических рекомендаций.
+Backend-система, объединяющая:
+- банковскую доменную модель (accounts, cards, transactions)
+- Telegram-бот интеграцию
+- rule engine для рекомендаций
+- статистику применения правил
 
-##  Стек
+Система анализирует поведение пользователей и формирует персонализированные рекомендации.
+
+---
+
+##  Технологии
+
+- Java 17
 - Spring Boot
-- JPA
+- Spring Web
+- Spring Data JPA
+- Hibernate
 - PostgreSQL
+- Maven
+- Telegram Bot API
+- Lombok
+
+---
 
 ##  Основные модули
 
-- User Management
-- Account & Banking Module
-- Transaction Service
-- Rule Engine
-- Recommendation Engine
-- Telegram Bot Integration
+###  Пользователи
+- Users
+- UserController
+- UserService
 
-##  Команда
-Backend Developer/TeamLead: Кирилл Майбо
-Backend Developer: Ольга Прохорова
-Backend Developer: Вирсавия Дышекова
+### 🏦 Банковская система
+- Account
+- Card
+- Transactions
+
+###  Telegram Bot
+- UsersTgBot
+- BotState
+
+###  Rule Engine
+- RuleEntity
+- DynamicRuleEvaluator
+- QueryConditionEntity
+- DynamicRuleService
+
+###  Статистика
+- RuleStat
+- RuleStatsController
+
+---
+
+##  Участники
+
+- Backend Developer / TeamLead: Кирилл Майбо
+- Backend Developer: Ольга Прохорова
+- Backend Developer: Вирсавия Дышекова
+
+---
+
+##  Навигация по Wiki
+
+- Архитектура системы
+- Rule Engine
+- API Documentation
+- Deployment Guide
