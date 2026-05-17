@@ -28,3 +28,27 @@ spring.datasource.telegram.driver-class-name=org.postgresql.Driver
 spring.jpa.hibernate.ddl-auto=update
 
 ./mvnw clean package
+
+## Запуск приложения
+
+java -jar target/telegrambot-0.0.1-SNAPSHOT.jar
+
+## Быстрый запуск
+./mvnw clean package && java -jar target/telegrambot-0.0.1-SNAPSHOT.jar
+
+
+## Проверка работы
+
+После запуска:
+
+API: http://localhost:8080
+Telegram bot: активен при корректном BOT_TOKEN
+PostgreSQL: подключение через DB_URL
+
+## Возможные проблемы
+- БД не подключается
+проверь PostgreSQL
+проверь DB_URL
+- Bot не отвечает
+проверь BOT_TOKEN
+проверь интернет доступ
