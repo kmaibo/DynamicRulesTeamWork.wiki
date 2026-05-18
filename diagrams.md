@@ -7,4 +7,4 @@
  - DynamicRuleEvaluator проверяет каждое правило
  - UserKnowledgeRepository выполняет проверки
  - Подходящие правила возвращаются пользователю
- - ****Telegram Bot отправляет рекомендации
+ - Telegram Bot отправляет рекомендации
